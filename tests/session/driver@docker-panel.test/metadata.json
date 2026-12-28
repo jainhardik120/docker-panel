@@ -1,0 +1,1 @@
+{"uuid": "driver@docker-panel.test", "name": "Docker Panel test driver", "description": "Test only: evaluates code in a throwaway session.", "shell-version": ["51"]}

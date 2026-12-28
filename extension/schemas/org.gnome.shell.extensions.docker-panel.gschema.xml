@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.docker-panel" path="/org/gnome/shell/extensions/docker-panel/">
+    <key name="terminal" type="s">
+      <default>'system'</default>
+      <summary>Terminal for Logs and Shell</summary>
+      <description>'system', 'custom', or the desktop file ID of a detected terminal.</description>
+    </key>
+    <key name="custom-command" type="s">
+      <default>''</default>
+      <summary>Custom terminal command</summary>
+      <description>{command} is replaced with the Docker command. Without it, the command is added at the end.</description>
+    </key>
+    <key name="container-shell" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="bash"/>
+        <choice value="sh"/>
+        <choice value="zsh"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Shell started inside containers</summary>
+    </key>
+    <key name="log-lines" type="i">
+      <range min="1" max="100000"/>
+      <default>200</default>
+      <summary>Log lines shown before following</summary>
+    </key>
+    <key name="socket-path" type="s">
+      <default>'/var/run/docker.sock'</default>
+      <summary>Docker Engine socket</summary>
+      <description>Change this for rootless Docker. Not shown in the preferences window.</description>
+    </key>
+  </schema>
+</schemalist>

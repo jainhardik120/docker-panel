@@ -1,0 +1,70 @@
+/* Layout shared by both colour variants. */
+.dp-menu { padding: 0; }
+.dp-panel { width: 460px; font-size: 14px; }
+.dp-indicator { spacing: 3px; }
+
+.dp-header { padding: 12px 12px 8px; spacing: 8px; }
+.dp-search { height: 26px; min-height: 26px; padding: 6px 14px; border-radius: 19px; border: none; }
+.dp-search .hint-text { margin-left: 6px; }
+
+.dp-icon-button { border-radius: 99px; padding: 0; }
+.dp-preferences { width: 38px; height: 38px; }
+.dp-quick { width: 32px; height: 32px; }
+.dp-copy { width: 26px; height: 26px; }
+
+.dp-body { padding: 0 8px 8px; }
+.dp-list, .dp-children { spacing: 2px; }
+.dp-divided { border-top-width: 1px; margin-top: 4px; padding-top: 4px; }
+.dp-children { margin-left: 18px; }
+
+.dp-row { border-radius: 12px; }
+.dp-row-main { border-radius: 12px; padding: 0 8px; height: 38px; }
+.dp-row-content { spacing: 8px; }
+.dp-section-head { height: 40px; border-radius: 10px; padding: 0 12px 0 8px; }
+.dp-with-columns { padding-right: 44px; }
+.dp-storage-row { padding-right: 12px; }
+.dp-quick { margin-right: 4px; }
+.dp-item { border-radius: 12px; }
+
+.dp-dot { width: 7px; height: 7px; border-radius: 5px; border-width: 1.5px; }
+.dp-cpu { width: 52px; text-align: right; font-feature-settings: "tnum"; }
+.dp-memory { width: 66px; text-align: right; font-feature-settings: "tnum"; }
+.dp-size { width: 62px; text-align: right; font-feature-settings: "tnum"; }
+
+.dp-strong { font-weight: bold; }
+.dp-note { font-size: 13px; }
+.dp-small { font-size: 12px; }
+.dp-mono { font-family: "Ubuntu Sans Mono", monospace; }
+
+.dp-detail { padding: 4px 10px 10px; spacing: 10px; }
+.dp-storage-detail { padding-top: 2px; spacing: 8px; }
+.dp-button-row { spacing: 6px; }
+.dp-project-actions { padding: 2px 10px 10px; }
+.dp-button, .dp-destructive { border-radius: 9px; height: 32px; padding: 0 6px; font-size: 13px; font-weight: normal; }
+.dp-action { height: 52px; border-radius: 10px; }
+.dp-action-content { spacing: 3px; }
+.dp-pill { height: 22px; border-radius: 11px; padding: 0 9px; font-size: 12px; }
+
+.dp-card { border-radius: 10px; }
+.dp-meter { padding: 8px 10px 9px; }
+.dp-meter-value { font-size: 15px; font-weight: bold; }
+.dp-graph { height: 28px; margin: 5px 0 4px; }
+
+.dp-fact { min-height: 28px; spacing: 8px; font-size: 13px; }
+.dp-fact-name { width: 108px; }
+
+.dp-process-toggle { height: 36px; border-radius: 10px; padding: 0 10px; }
+.dp-process-head { spacing: 8px; font-size: 13px; }
+.dp-process-table { padding: 0 10px 8px; font-size: 12px; }
+.dp-process { padding: 3px 0; spacing: 6px; }
+.dp-process-pid { width: 54px; }
+.dp-process-cpu { width: 60px; text-align: right; }
+.dp-process-memory { width: 74px; text-align: right; }
+
+.dp-empty { padding: 16px 8px; }
+.dp-problem { padding: 12px 20px 20px; spacing: 8px; }
+.dp-retry { padding: 0 14px; margin-top: 4px; }
+
+.dp-footer { min-height: 36px; padding: 6px 12px 6px 16px; spacing: 8px; font-size: 13px; border-top-width: 1px; }
+.dp-footer-button { padding: 0 14px; }
+.dp-destructive { font-weight: bold; }

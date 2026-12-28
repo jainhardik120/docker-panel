@@ -1,0 +1,8 @@
+{
+  "uuid": "docker-panel@jainhardik120",
+  "name": "Docker Panel",
+  "description": "Manage Docker containers, images and volumes from the top bar.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.docker-panel",
+  "version-name": "1.0"
+}

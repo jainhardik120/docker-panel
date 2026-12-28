@@ -1,0 +1,27 @@
+@import url("common.css");
+
+.dp-panel { color: #2e2e33; }
+.dp-dim { color: #5e5c64; }
+.dp-search { background-color: rgba(0,0,0,0.07); color: #2e2e33; }
+.dp-divided, .dp-footer { border-color: rgba(0,0,0,0.12); }
+.dp-open { background-color: rgba(0,0,0,0.045); }
+.dp-card { background-color: rgba(255,255,255,0.75); }
+
+.dp-row, .dp-row-main, .dp-process-toggle, .dp-icon-button { background-color: transparent; color: #2e2e33; }
+.dp-row:hover, .dp-process-toggle:hover { background-color: rgba(0,0,0,0.05); }
+.dp-button { background-color: rgba(0,0,0,0.07); color: #2e2e33; }
+.dp-button:hover, .dp-icon-button:hover { background-color: rgba(0,0,0,0.13); }
+.dp-button:active, .dp-icon-button:active { background-color: rgba(0,0,0,0.20); }
+.dp-danger, .dp-danger:hover { color: #c01c28; }
+.dp-destructive { background-color: #c01c28; color: #ffffff; }
+.dp-destructive:hover { background-color: #d32f3b; }
+
+.dp-search:focus, .dp-row:focus, .dp-row-main:focus, .dp-button:focus, .dp-icon-button:focus,
+.dp-process-toggle:focus, .dp-destructive:focus { box-shadow: inset 0 0 0 2px -st-accent-color; }
+
+.dp-dot { border-color: #77767b; }
+.dp-running, .dp-restarting { background-color: #26a269; border-color: #26a269; }
+.dp-paused { background-color: #cd9309; border-color: #cd9309; }
+
+.dp-graph-cpu { color: #1c71d8; }
+.dp-graph-memory { color: #c64600; }
