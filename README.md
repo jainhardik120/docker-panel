@@ -93,3 +93,7 @@ Docker. The other modes never touch the real session or real Docker data. Do not
 `driver@docker-panel.test` in a real session: it runs any code sent to it.
 
 Logs: `journalctl --user -b -o cat /usr/bin/gnome-shell | grep -i docker`
+
+## License
+
+[MIT](LICENSE)
